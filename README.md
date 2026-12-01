@@ -1,3 +1,6 @@
+>[!CAUTION]
+>公式で Bus Job と Car Job に対応したので、このプラグインは不要になりました。公式のプラグインをご利用ください。
+
 # SHSCSTelemetry_custom
 
 SimHub を Euro Truck Simulator 2（ETS2）/ American Truck Simulator（ATS）で利用する際のテレメトリプラグイン `SHETS2Telemetry_x64.dll` を置き換える、カスタム版プラグインです。
